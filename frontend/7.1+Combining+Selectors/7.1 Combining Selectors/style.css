@@ -1,0 +1,23 @@
+/*grouping selectors*/
+h1, h2 {
+    color: blueviolet;
+}
+
+/* child selector (only direct childs) */
+.box > p {
+    color: firebrick;
+}
+
+/* descendant selector (all descendants) */
+.box li {
+    color: blue;
+}
+
+/* chain selector */
+li.done {
+    color: seagreen;
+}
+
+ul > p.done {
+    font-size: 0.5rem;
+}

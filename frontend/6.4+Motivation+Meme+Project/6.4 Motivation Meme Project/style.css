@@ -1,0 +1,26 @@
+    body {
+      background-color: black;
+    }
+
+    #main-container {
+      width: 50%;
+      margin-left: 25%;
+      text-align: center;
+    }
+
+    #main-image {
+      width: 100%;
+      border: 5px solid white;
+      margin-top: 20px;
+    }
+
+    h1 {
+      font-family: "Libre Baskerville", serif;
+      color: white;
+      text-transform: uppercase;
+      margin-top: 20px;
+    }
+
+    p {
+      color: white;
+    }

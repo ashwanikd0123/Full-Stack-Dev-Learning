@@ -1,0 +1,56 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 50px 50px 0 50px;
+  background-color: #ddd8cb;
+  flex-direction: column;
+  min-height: 95vh;
+}
+
+p {
+  margin: 0px;
+}
+
+.card > img {
+  position: relative;
+  float: left;
+  width: 40%;
+  margin-right: 50px;
+}
+
+.card {
+  position: relative;
+  width: 50%;
+}
+
+.left {
+  float: left;
+  width: 50%;
+}
+
+.right{
+  float: right;
+  width: 50%;
+}
+
+@media (max-width: 680px) {
+  .left, .right, .card {
+    float: none;
+    width: 100%;
+  }
+  .card > img {
+    width: 100%;
+    margin: 0px;
+    margin-bottom: 20px;
+  }
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+footer {
+  clear: both;;
+  text-align: right;
+  color: midnightblue;
+}
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Flag Project</title>
+  <style>
+    body {
+      margin: 0px;
+      padding: 8px;
+    }
+
+    p {
+      position: relative;
+      margin: 0px;
+    }
+
+    #flag {
+      position: static;
+      width: 900px;
+      height: 600px;
+      background-color: #CE1126;
+      text-align: center;
+      font-size: 4.5em;
+      color: white;
+    }
+
+    #flag > div {
+      position: absolute;
+      top: 150px;
+      width: 900px;
+      height: 300px;
+      background-color: #002868;
+      text-align: center;
+    }
+
+    #flag > div > div {
+      position: absolute;
+      top: 50px;
+      left: 350px;
+      width: 200px;
+      height: 200px;
+      margin: 0px;
+      align-content: center;
+      background-color: white;
+      border-radius: 50%;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="flag">
+    <p>The Flag</p>
+    <div>
+      <div>
+        <p>of <br>Laos</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
